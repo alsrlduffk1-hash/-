@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 BOT_TOKEN = os.environ["BOT_TOKEN"]
 CHAT_ID = os.environ["CHAT_ID"]
 URL = "https://m.place.naver.com/place/2021736667/ticket"
-KEYWORD = "컨설팅"
+KEYWORD = "컨설팅 예약"
 
 
 def send_telegram(message):
